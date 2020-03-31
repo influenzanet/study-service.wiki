@@ -2,6 +2,10 @@
 
 Purpose of this page is to describe the study data model, workflows and methods supported by the study engine.
 
+## Participant state
+The participant state describes the currently relevant information about the participant, such as what surveys are assigned or (if applicable) previous responses to certain questions. At triggered events, this state can help determine the next actions to perform and how to update the state.
+
+
 ## Database structure
 Study relevant data will be stored in an instance specific database:
 
