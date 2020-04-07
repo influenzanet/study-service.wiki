@@ -16,6 +16,6 @@ Study relevant data will be stored in an instance specific database:
 
 **Study specific collections**: Collection names for collections belonging only to a specific study start with the `studyKey`.
 - `<studyKey>_participants`: current state of each participant, where they are in the study, assigned surveys etc. is stored here.
-- `<studyKey>_surveys`: a copy of each survey used in the study is stored here. (The survey object can store different versions as well - version control is a different topic - todo: add ref here when documented.)
+- `<studyKey>_surveys`: a copy of each survey used in the study is stored here. Also the rules for generating the survey context and prefill list are in this collection. (The survey object can store different versions as well - version control is a different topic - todo: add ref here when documented.)
 - `<studyKey>_messageBoard`: store commands and messages for participants, that the system can poll them by the user id.
 - `<studyKey>_surveyResponses`: submitted survey responses are stored in this collection.
