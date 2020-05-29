@@ -26,7 +26,9 @@ If survey with specified key was never submitted yet, should return false.
 * `response item key: <ExpressionArg.str>`: (optional) specify a surveyKey this should be checked for. If not defined, all survey submissions has to be older than the specified time. 
 
 Example: 
+
 `data: [ { dtype: 'num', num: 579600 }, { str: 'weekly' } ]` 
+
 `data: [ { dtype: 'num', num: 579600 }]` 
 
 **Returns**:
